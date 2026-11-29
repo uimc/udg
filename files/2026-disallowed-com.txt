@@ -16,7 +16,6 @@ xn--8ci.com   ✰.com
 xn--8yg.com   ₠.com
 xn--9yg.com   ₡.com
 xn--13h.com   ☑.com
-xn--14h.com   ☴.com
 xn--16h.com   ♺.com
 xn--22h.com   ◯.com
 xn--26h.com   ♻.com
@@ -99,7 +98,6 @@ xn--51ha.com   ●●.com
 xn--84ha.com   ☻☻.com
 xn--e5he.com   ♀♂.com
 xn--g6ho.com   ♥♬.com
-xn--l6he.com   ♪♬.com
 xn--x-jca.com   x§.com
 xn--1-xca.com   1®.com
 xn--i-n3p.com   i♥.com
@@ -119,10 +117,6 @@ xn--pono-wga.com   po®no.com
 xn--iyou-5u3b.com   i♥you.com
 xn--aveda-bia.com   aveda®.com
 xn--aveda-gha.com   aveda©.com
-xn--estee-bia.com   estee®.com
-xn--estee-gha.com   estee©.com
-xn--gloss-bia.com   gloss®.com
-xn--gloss-gha.com   gloss©.com
 xn--intel-bia.com   intel®.com
 xn--lamer-bia.com   lamer®.com
 xn--lamer-gha.com   lamer©.com
@@ -136,8 +130,6 @@ xn--auchan-nia.com   auchan©.com
 xn--auchan-nja.com   auchan®.com
 xn--chanel-hja.com   ®chanel.com
 xn--chanel-nja.com   chanel®.com
-xn--lauder-nia.com   lauder©.com
-xn--lauder-nja.com   lauder®.com
 xn--opyat-bhad.com   ©opy©at.com
 xn--patent-2ha.com   §patent.com
 xn--nownews-zka.com   nownews®.com
@@ -145,7 +137,6 @@ xn--clinique-1ka.com   clinique©.com
 xn--clinique-cma.com   clinique®.com
 xn--cocacola-cma.com   cocacola®.com
 xn--internet-1ka.com   internet©.com
-xn--jomalone-1ka.com   jomalone©.com
 xn--jomalone-cma.com   jomalone®.com
 xn--mckesson-1ka.com   mckesson©.com
 xn--mckesson-cma.com   mckesson®.com
@@ -159,12 +150,8 @@ xn--firstplace-0oa.com   firstplace®.com
 xn--nownetwork-0oa.com   nownetwork®.com
 xn--elcompanies-dqa.com   elcompanies®.com
 xn--elcompanies-noa.com   elcompanies©.com
-xn--esteelauder-dqa.com   esteelauder®.com
-xn--esteelauder-noa.com   esteelauder©.com
 xn--maccosmetics-pra.com   maccosmetics®.com
 xn--maccosmetics-upa.com   maccosmetics©.com
-xn--prescriptives-1qa.com   prescriptives©.com
-xn--prescriptives-1sa.com   prescriptives®.com
 xn--bumbleandbumble-gta.com   bumbleandbumble©.com
 xn--bumbleandbumble-qva.com   bumbleandbumble®.com
 xn--bobbibrownessentials-g2a.com   bobbibrownessentials®.com
